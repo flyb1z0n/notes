@@ -24,8 +24,8 @@
  \absolute {
   \time 3/4
   \key c \major
-  g'8^"Hard version" g'8 <a' d'' c''>4-213\arpeggio g'4 |
-  <c'' g' d'' c'>4-"C"\arpeggio <b' g' d' b a>4-"G"\arpeggio r4 |
+  g'8^"Hard version" g'8 <a' e' c'>4-"Cadd6"\arpeggio g'4 |
+  <c'' g' e' c'>4-"C"\arpeggio <b' g' d' b a>4-"G"\arpeggio r4 |
   % TBD
 }
 }
